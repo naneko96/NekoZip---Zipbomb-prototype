@@ -1,8 +1,8 @@
 # NekoZip---Zipbomb-prototype
 
-WARNING — DO NOT EXTRACT
+WARNING : DO NOT EXTRACT
 
-This repo contains a highly compressed archive I made just for fun because I was bored. Do not decompress or extract it on any real, networked, or production machine — doing so could consume all disk space and break systems.
+This repo contains a highly compressed archive I made just for fun because I was bored. Do not decompress or extract it on any real, networked, or production machine , doing so could consume all disk space and break systems.
 
 Quick facts
 
